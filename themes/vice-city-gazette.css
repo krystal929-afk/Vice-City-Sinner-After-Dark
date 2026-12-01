@@ -1132,69 +1132,30 @@ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-ink .vcs-v3-deck{
  }
 }
 
-/* NOVEMBER 30 EDITORIAL UPDATE: a true newspaper-sized master masthead. */
-html[data-vcs-theme="vice-city-gazette"] .paper-header .reference-masthead {
- display:block!important;position:relative;overflow:hidden!important;
- width:100%!important;max-width:none!important;
- background:#110c10!important;
- border-bottom:1px solid #a77770!important
+
+/* Masthead sizing ONLY. No new logo, fonts, colors or layout components. */
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead {
+  overflow: hidden !important;
 }
-html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{
- display:block!important;width:100%!important;
- height:clamp(240px,22vw,330px)!important;
- max-height:none!important;object-fit:cover!important;
- object-position:50% 50%!important;filter:none!important;
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+  display: block !important;
+  width: 124% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  margin-left: -12% !important;
+  object-fit: contain !important;
+  object-position: center !important;
 }
-html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead{display:none!important}
-@media(max-width:800px){
- html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{
-  height:clamp(185px,25vw,250px)!important;
- }
+@media (max-width: 850px) {
+  html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+    width: 150% !important;
+    margin-left: -25% !important;
+  }
 }
-@media(max-width:680px){
- html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{display:none!important}
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead{
-  display:flex!important;flex-direction:column;align-items:center;justify-content:center;
-  text-align:center;gap:0;padding:20px 10px 12px;
-  min-height:192px!important;
-  background:radial-gradient(ellipse at center,#33202c 0%,#160f19 54%,#08090c 100%);
-  color:#f5dec1;position:relative;isolation:isolate;overflow:hidden;
-  text-shadow:0 2px 6px #0009;
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead::before,
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead::after{
-  content:"";position:absolute;top:0;bottom:0;width:29%;z-index:-1;
-  opacity:.8;background-image:url("../assets/november/illustrated-masthead.jpg");
-  background-repeat:no-repeat;background-size:auto 192px;
-  pointer-events:none
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead::before{left:0;background-position:left center}
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead::after{right:0;background-position:right center}
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead small{
-  font:italic 700 18px/1 Georgia,serif;letter-spacing:.13em;
-  margin-bottom:4px;color:#f0c7ad
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead strong,
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead b{
-  display:block!important;font-family:Georgia,"Times New Roman",serif!important;
-  font-style:normal!important;font-weight:800!important;
-  font-size:clamp(2.7rem,11vw,5rem)!important;line-height:.91!important;
-  letter-spacing:-.065em!important;color:#ffe4bc
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead b{
-  font-size:clamp(3.05rem,12.3vw,5.5rem)!important
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead em{
-  display:block;font:700 9px/1.35 "Barlow Condensed",Arial,sans-serif;
-  letter-spacing:.17em;color:#e6c1a8;
-  margin-top:13px;max-width:97%;font-style:normal
- }
-}
-@media(max-width:380px){
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead strong{
-  font-size:clamp(2.3rem,10vw,2.75rem)!important
- }
- html[data-vcs-theme="vice-city-gazette"] .vcs-mobile-masthead b{
-  font-size:clamp(2.65rem,11.5vw,3.1rem)!important
- }
+@media (max-width: 680px) {
+  html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+    width: 180% !important;
+    margin-left: -40% !important;
+  }
 }

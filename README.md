@@ -101,3 +101,10 @@ For status and editorial issue metadata see editorial/november-2026.json. Do not
 This visual update is the first staging-only implementation of the approved darker newspaper mockup: illustrated black masthead; oxblood print labels; warm paper story panels; high-contrast readable Georgia headlines; five cohesive original editorial paintings. CSS uses the existing vice-city-gazette theme and is reversible. The five original articles, existing story text, archive, Strange Desk, Design Desk and Art Vault remain intact. All new image sources are registered in artwork-slots.js and editable through the Art Vault.
 
 There is no production deployment. Do not merge this staging repository into vicecitysinner.com until the editor approves desktop/mobile layout and article imagery.
+
+
+## Editorial revision 30 November 2026
+
+The five-article issue uses the newly uploaded Final Drafts DOCX. Story four, "When You Start Making Yourself an Outsider" (CULTURE / BELONGING), replaces "You Can Leave Before the Last Song." The superseded staging draft remains preserved but is no longer linked in this edition.
+
+The Gazette masthead is taller on desktop and uses large, legible text with illustrated ornamentation on mobile. New Outsider artwork is a richly painted illustration. Art Vault and Design Desk have been updated. Production vicecitysinner.com remains unchanged.

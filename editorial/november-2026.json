@@ -1,7 +1,7 @@
 {
   "edition": "November 2026",
   "status": "staging_proof_not_published",
-  "source": "Vice_City_Sinner_Five_Articles_Copyedited.docx (November 18, 2026)",
+  "source": "Vice_City_Sinner_Five_Articles_Final_Drafts.docx (user upload November 30, 2026)",
   "artwork_status": "five original illustrative proof artworks; replace or approve individually through Art Vault",
   "date_precision": "month only; no fabricated per-story publication dates",
   "article_count": 5,
@@ -11,7 +11,7 @@
       "slug": "sidewalk",
       "url": "sidewalk.html",
       "category": "SOCIETY / CITIES",
-      "wordcount": 1778,
+      "wordcount": 1780,
       "artwork": "assets/november/sidewalk.svg"
     },
     {
@@ -31,19 +31,19 @@
       "artwork": "assets/november/black.svg"
     },
     {
-      "title": "You Can Leave Before the Last Song",
-      "slug": "last-song",
-      "url": "last-song.html",
-      "category": "CULTURE / NIGHTLIFE",
-      "wordcount": 632,
-      "artwork": "assets/november/last-song.svg"
+      "title": "When You Start Making Yourself an Outsider",
+      "slug": "outsider",
+      "url": "outsider.html",
+      "category": "CULTURE / BELONGING",
+      "wordcount": 765,
+      "artwork": "assets/november/illustrated-outsider.jpg"
     },
     {
       "title": "Gen X vs. Millennials: A Generational Death Match",
       "slug": "genx",
       "url": "genx-millennials.html",
       "category": "CULTURE / HUMOR",
-      "wordcount": 1468,
+      "wordcount": 1483,
       "artwork": "assets/november/genx.svg"
     }
   ],

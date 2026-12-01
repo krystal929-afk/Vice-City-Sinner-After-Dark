@@ -245,17 +245,17 @@ window.VCS_ART_SLOTS = [
     "kind": "image"
   },
   {
-    "id": "nov-home-last-song",
+    "id": "nov-home-outsider",
     "page": "index.html",
-    "label": "You Can Leave Before the Last Song / original illustrated art",
-    "src": "assets/november/illustrated-last-song.jpg",
+    "label": "When You Start Making Yourself an Outsider / original illustrated art",
+    "src": "assets/november/illustrated-outsider.jpg",
     "kind": "image"
   },
   {
-    "id": "nov-archive-last-song",
+    "id": "nov-archive-outsider",
     "page": "archive.html",
-    "label": "You Can Leave Before the Last Song / original illustrated art",
-    "src": "assets/november/illustrated-last-song.jpg",
+    "label": "When You Start Making Yourself an Outsider / original illustrated art",
+    "src": "assets/november/illustrated-outsider.jpg",
     "kind": "image"
   },
   {
@@ -284,6 +284,13 @@ window.VCS_ART_SLOTS = [
     "page": "genx-millennials.html",
     "label": "Gen X vs. Millennials: A Generational Death Match / original illustrated art",
     "src": "assets/november/illustrated-genx.jpg",
+    "kind": "image"
+  },
+  {
+    "id": "outsider-1",
+    "page": "outsider.html",
+    "label": "When You Start Making Yourself an Outsider / original illustrated art",
+    "src": "assets/november/illustrated-outsider.jpg",
     "kind": "image"
   }
 ];

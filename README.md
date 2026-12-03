@@ -108,3 +108,12 @@ There is no production deployment. Do not merge this staging repository into vic
 The five-article issue uses the newly uploaded Final Drafts DOCX. Story four, "When You Start Making Yourself an Outsider" (CULTURE / BELONGING), replaces "You Can Leave Before the Last Song." The superseded staging draft remains preserved but is no longer linked in this edition.
 
 The Gazette masthead is taller on desktop and uses large, legible text with illustrated ornamentation on mobile. New Outsider artwork is a richly painted illustration. Art Vault and Design Desk have been updated. Production vicecitysinner.com remains unchanged.
+
+
+## Permanent editorial identity and Strange Desk filing cabinet
+
+The canonical Vice City Sinner territory line, “Surf City to Vice City and all the weird, ugly, filthy and pervy things in between,” now appears in a dedicated reusable imprint on every page. It remains in all footers. Southern California is the origin, South Florida the home, not the limit of coverage. For approved brand usage and social references see editorial/brand-identity.json.
+
+The Strange Desk is a proper standing department rather than a fictional notice board. Its artwork and original source-linked November stories are preserved. The redesigned page is notices.html, with its own scoped style sheet strange-desk.css. All months get immutable numbered files such as strange-desk/2026-11.html, indexed by editorial/strange-desk/issues.json. See editorial/strange-desk/README.md for continuity and source rules.
+
+The approved front-page composition, masthead graphic, article bodies, and production vicecitysinner.com are untouched.

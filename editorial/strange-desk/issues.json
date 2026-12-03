@@ -12,11 +12,11 @@
   },
   "issues": [
     {
-      "id": "2026-11",
+      "id": "2026-12",
       "file_number": "001",
-      "display_name": "November 2026",
-      "state": "staging proof",
-      "archive_url": "strange-desk/2026-11.html",
+      "display_name": "December 2026",
+      "state": "staging proof / not yet published",
+      "archive_url": "strange-desk/2026-12.html",
       "source_manifest": "editorial/oddities.json",
       "stories": [
         {
@@ -37,7 +37,8 @@
           "url": "https://www.aol.com/articles/tom-jerry-stamped-kilo-cocaine-002833000.html",
           "source_name": "Miami Herald reporting · October 2–3, 2026"
         }
-      ]
+      ],
+      "freshness_review_required": true
     }
   ],
   "ongoing_rules": [
@@ -47,5 +48,9 @@
     "No automated fabricated content or invented future issues",
     "Maintain approved artwork and design DNA while the theme of each issue can vary",
     "Verify all links and event dates before approving public publication"
-  ]
+  ],
+  "skipped_issues": [
+    "November 2026"
+  ],
+  "release_note": "November 2026 was skipped. File 001 was never published as a November issue and has been assigned to December. Verify Oct 2026 reports for freshness before public release."
 }

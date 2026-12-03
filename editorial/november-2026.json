@@ -1,6 +1,6 @@
 {
-  "edition": "November 2026",
-  "status": "staging_proof_not_published",
+  "edition": "November 2026 (SKIPPED)",
+  "status": "skipped_not_published",
   "source": "Vice_City_Sinner_Five_Articles_Final_Drafts.docx (user upload November 30, 2026)",
   "artwork_status": "five original illustrative proof artworks; replace or approve individually through Art Vault",
   "date_precision": "month only; no fabricated per-story publication dates",
@@ -48,5 +48,8 @@
     }
   ],
   "preservation": "five previously published original stories remain accessible in the article archive",
-  "release_policy": "staging only; do not deploy to vicecitysinner.com without explicit approval"
+  "release_policy": "staging only; do not deploy to vicecitysinner.com without explicit approval",
+  "published": false,
+  "superseded_by": "editorial/december-2026.json",
+  "note": "No November 2026 issue was released. This file is retained only as staging development history; all five stories belong to December 2026."
 }

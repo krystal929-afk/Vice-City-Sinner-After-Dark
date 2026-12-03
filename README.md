@@ -117,3 +117,12 @@ The canonical Vice City Sinner territory line, “Surf City to Vice City and all
 The Strange Desk is a proper standing department rather than a fictional notice board. Its artwork and original source-linked November stories are preserved. The redesigned page is notices.html, with its own scoped style sheet strange-desk.css. All months get immutable numbered files such as strange-desk/2026-11.html, indexed by editorial/strange-desk/issues.json. See editorial/strange-desk/README.md for continuity and source rules.
 
 The approved front-page composition, masthead graphic, article bodies, and production vicecitysinner.com are untouched.
+
+
+## DECEMBER 2026 ISSUE CORRECTION (2026-12-03)
+
+The editor confirmed November 2026 was skipped. The five current articles are the December 2026 issue. Current issue labels, article folios, archive and About references were corrected to December without changing the approved illustrated masthead, article text or existing artwork file paths (the old asset folder name is internal).
+
+The Strange Desk's inaugural File 001 was a staging artifact and was never released in November. Its permanent archive is now strange-desk/2026-12.html; the old preview URL strange-desk/2026-11.html explains the skipped month and forwards to December. The actual report dates (1927-05-20, 2026-10-06 and 2026-10-02) stay unchanged. The October stories require recency review before public release.
+
+The full approved Surf City to Vice City geographic identity remains visible in one clean ribbon, without redundant icon or publication name. The illustrated masthead, prior approved design and article bodies remain untouched. Staging only; production untouched.

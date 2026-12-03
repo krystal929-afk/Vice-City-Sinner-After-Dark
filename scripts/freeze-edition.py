@@ -6,8 +6,8 @@ The saved issue is a full independent copy, including original images, CSS,
 scripts, and HTML. The registry is updated separately from the article archive.
 
 Example:
-    python scripts/freeze-edition.py --slug november-2026 --name "November 2026" \
-        --date 2026-11 --issue 1 --design-pack my-edition.json
+    python scripts/freeze-edition.py --slug december-2026 --name "December 2026" \
+        --date 2026-12 --issue 1 --design-pack my-edition.json
 
 Do not run for staging proofs or unapproved issues.
 """

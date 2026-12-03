@@ -126,3 +126,12 @@ The editor confirmed November 2026 was skipped. The five current articles are th
 The Strange Desk's inaugural File 001 was a staging artifact and was never released in November. Its permanent archive is now strange-desk/2026-12.html; the old preview URL strange-desk/2026-11.html explains the skipped month and forwards to December. The actual report dates (1927-05-20, 2026-10-06 and 2026-10-02) stay unchanged. The October stories require recency review before public release.
 
 The full approved Surf City to Vice City geographic identity remains visible in one clean ribbon, without redundant icon or publication name. The illustrated masthead, prior approved design and article bodies remain untouched. Staging only; production untouched.
+
+
+## December 2026 header and date cleanup
+
+December 2026 is the current advance proof. November 2026 was skipped and never appears as a published issue. The archive describes the December proof and the front page no longer shows potentially misleading issue number 02. The old strange-desk/2026-11.html is only a redirect that explains the skipped month; its real archived file is strange-desk/2026-12.html (File 001).
+
+The geographic identity remains the exact approved “Surf City to Vice City and all the weird, ugly, filthy and pervy things in between.” It now appears as a quiet, smaller imprint beneath the unchanged navigation and illustrated masthead instead of a competing decorative band. The brand stylesheet change is scoped to that imprint only.
+
+Original historical/document dates (the October 2026 source reports, 1927 Rosie photograph, November research and manuscript upload dates) were not changed. Real editorial source facts are not retconned to December.
